@@ -1,0 +1,10 @@
+# Travel AI Agent Dependencies
+
+# MCP (Model Context Protocol)
+mcp>=1.0.0
+
+# Ollama Python client
+ollama>=0.4.0
+
+# Additional utilities
+asyncio
